@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Page</title>
+    <style>
+        input:focus {
+            border: solid 1px blue;
+        }
+        .error {
+            color: red;
+            display: none;
+        }
+    </style>
+</head>
+<body style="background-color: beige; text-align: center;">
+    <h2>Registration Form</h2>
+    <form action="Thankyou.html" method="get" onsubmit="return validateForm()">
+        Full Name <input type="text" id="full_name" name="full_name" required placeholder="Enter your Name:" onblur="validateFullName()" onfocus="this.style.border='solid 1px blue'" onblur="this.style.border=''; validateFullName()">
+        <span id="name_error" class="error"> invalid name</span><br><br>
+        Email <input type="email" name="email" required><br><br>
+        City:
+        <select name="city">
+            <option value="">Select City</option>
+            <option value="luxor">New York</option>
+            <option value="sohag">Los Angeles</option>
+        </select><br><br>
+        Password <input type="password" id="password" name="password" required><br><br>
+        Repeat password <input type="password" id="repeat_password" name="repeat_password" required onblur="validatePasswords()">
+        <span id="password_error" class="error"> password and repeat password should be the same</span><br><br>
+        <input type="checkbox" name="terms" required> I accept the terms and conditions<br><br>
+        <input type="submit" value="Register">
+    </form>
+
+    <script>
+        function validateFullName() {
+            const fullName = document.getElementById('full_name');
+            const error = document.getElementById('name_error');
+            if (fullName.value.trim() == "" || fullName.value.trim().length <= 3) {
+                error.style.display = 'inline';
+                return false;
+            } else {
+                error.style.display = 'none';
+                return true;
+            }
+        }
+
+        function validatePasswords() {
+            const password = document.getElementById('password');
+            const repeatPassword = document.getElementById('repeat_password');
+            const error = document.getElementById('password_error');
+            if (password.value != repeatPassword.value) {
+                error.style.display = 'inline';
+                return false;
+            } else {
+                error.style.display = 'none';
+                return true;
+            }
+        }
+
+        function validateForm() {
+            return validateFullName() && validatePasswords();
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ads</title>
+</head>
+<body>
+    <h1>Limited Time Special Offer!</h1>
+    <div id="adText"></div>
+    <button onclick="window.close()">Close Advertisement</button>
+
+    <script>
+        let adContent = "hjkljhgfcvhbnjkl;;kjhgfdsghjklkjhgfdfcvbhytffjdghjdfnurytgbdhfvbfhjkgbkrjdhgjghbghbgnfdnjkrhthdkjgfjgkfngnhjktkjhbkghjgfnjkgfjkdnhtnkjrbhkjgbfbjkdnjkhntjdhnjgfnkdjhuithdhfgbnnfgjfdityeuwooeifndsljlscnsdnf4w4oiui4utjirejkkflkdfjkfkrjkrjtkjkjtjrelktjkrji4muierituijkm,sdmf,mgnrkgldjkjkrktjkfdkgmm, vdfmkltrdktjklrjkglnfk,dmdf,gklrd;lslmd;lkdjlgjndrkllgjkdjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkfjgkf "
+        let index = 0;
+        function typeText() {
+            if (index < adContent.length) {
+                document.getElementById('adText').innerHTML += adContent.charAt(index);
+                index++;
+                setTimeout(typeText, 20);
+            }
+        }
+        window.onload = typeText;
+    </script>
+</body>
+</html>

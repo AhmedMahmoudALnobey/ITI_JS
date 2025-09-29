@@ -1,0 +1,21 @@
+{
+    "products" :  [
+        {
+            "prdName":"item1",
+            "prdPrice":200
+        },
+        {
+            "prdName":"item1",
+            "prdPrice":200
+        } ,   {
+            "prdName":"item1",
+            "prdPrice":200
+        }  ,  {
+            "prdName":"item1",
+            "prdPrice":200
+        }  ,  {
+            "prdName":"item1",
+            "prdPrice":200
+        }
+    ]
+}

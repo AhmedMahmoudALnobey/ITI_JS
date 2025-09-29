@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f5f5f5;
+            text-align: center;
+        }
+        .welcome-message {
+            font-size: 36px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .social-buttons {
+            display: flex;
+            gap: 20px;
+        }
+        .social-button {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            color: white;
+        }
+        .facebook {
+            background-color: #3b5998;
+        }
+        .twitter {
+            background-color: #1da1f2;
+        }
+    </style>
+</head>
+<body>
+    <div class="welcome-container">
+        <div class="welcome-message" id="welcomeMessage"></div>
+        
+        <div class="social-buttons">
+            <button class="social-button facebook" onclick="openFacebook()">
+                Visit Facebook
+            </button>
+            <button class="social-button twitter" onclick="openTwitter()">
+                Visit Twitter
+            </button>
+        </div>
+    </div>
+    
+    <a href="#"onclick="return openAdAfterDelay()">Show Advertisement</a>
+    <a href="#" onclick="closeAd()">Close Advertisement</a>
+
+    <script src="main.js"></script>
+</body>
+</html>
+
